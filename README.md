@@ -1,4 +1,4 @@
-# aifunfacts
+# insta-vids
 
 Companion site for the Instagram page [@aifunfacts2026](https://www.instagram.com/aifunfacts2026/): one page, **India Startups**, with a collapsible section per domain.
 
